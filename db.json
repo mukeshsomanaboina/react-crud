@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "TV",
+      "price": 25000,
+      "category": "laptop"
+    },
+    {
+      "id": "102",
+      "name": "AC",
+      "price": "45000",
+      "category": "laptop"
+    },
+    {
+      "id": "103",
+      "name": "cool",
+      "price": "35008",
+      "category": "laptop"
+    }
+  ]
+}
